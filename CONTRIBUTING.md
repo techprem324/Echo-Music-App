@@ -430,7 +430,7 @@ If you have questions about contributing:
 
 1. Check the [GitHub Discussions](https://github.com/iad1tya/Echo-Music/discussions)
 2. Create a new discussion
-3. Contact maintainers directly through GitHub
+3. Contact maintainers at [funechomusic@gmail.com](mailto:funechomusic@gmail.com)
 
 ### Recognition
 
@@ -446,7 +446,7 @@ If you have questions about contributing:
 
 1. Check the [GitHub Discussions](https://github.com/iad1tya/Echo-Music/discussions)
 2. Create a new discussion
-3. Contact maintainers directly
+3. Contact maintainers at [funechomusic@gmail.com](mailto:funechomusic@gmail.com)
 
 Thank you for contributing to Echo Music!
 
