@@ -88,6 +88,9 @@ Echo Music is an independent open-source project and is not affiliated with YouT
 ## Contributors
 
 <!-- readme: contributors -start -->
+<table>
+<tr><td align="center"><a href="https://github.com/techprem324"><img src="https://avatars.githubusercontent.com/u/181866374?v=4" width="60" height="60" /></a></td></tr>
+</table>
 <!-- readme: contributors -end -->
 
 ## License
