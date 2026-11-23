@@ -85,6 +85,11 @@ Download the latest APK from [Releases](https://github.com/techprem324/Echo-Musi
 
 Echo Music is an independent open-source project and is not affiliated with YouTube or Google. It does not host media; users are responsible for following applicable laws and service terms.
 
+## Contributors
+
+<!-- readme: contributors -start -->
+<!-- readme: contributors -end -->
+
 ## License
 
 Licensed under [GPL-3.0](LICENSE).
