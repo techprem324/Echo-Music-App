@@ -93,6 +93,12 @@ Echo Music is an independent open-source project and is not affiliated with YouT
 </table>
 <!-- readme: contributors -end -->
 
+##Downloads
+
+linux: https://echomusic.fun/ 
+desktop: https://desktop.echomusic.fun/
+
+
 ## License
 
 Licensed under [GPL-3.0](LICENSE).
